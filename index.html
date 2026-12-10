@@ -1,0 +1,574 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Torres G. Arquitectura | Proyecto arquitectónico y construcción</title>
+<meta name="description" content="Despacho de arquitectura que proyecta y construye espacios cómodos, funcionales y ergonómicos. Asesoría, planos, renders y obra. Escríbenos por WhatsApp.">
+<meta name="theme-color" content="#0C0C0E">
+<meta name="robots" content="index, follow">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="es_MX">
+<meta property="og:site_name" content="Torres G. Arquitectura">
+<meta property="og:title" content="Torres G. Arquitectura | Proyecto arquitectónico y construcción">
+<meta property="og:description" content="Proyectamos y construimos espacios cómodos, funcionales y ergonómicos. Asesoría, planos, renders y obra.">
+<meta property="og:image" content="assets/img/02-485794924-986688446904642-77662857302313.jpg">
+<meta property="og:image:alt" content="Logotipo de Torres G. Arquitectura sobre fondo rojo">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="Torres G. Arquitectura | Proyecto arquitectónico y construcción">
+<meta name="twitter:description" content="Despacho de arquitectura: proyecto, planos, renders y construcción con enfoque en confort y ergonomía.">
+<meta name="twitter:image" content="assets/img/02-485794924-986688446904642-77662857302313.jpg">
+<link rel="icon" type="image/png" href="assets/isotipo-rojo.png">
+<link rel="apple-touch-icon" href="assets/isotipo-rojo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,100..900&family=JetBrains+Mono:wght@400;500&family=Jost:wght@300;400;500;600&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+<script>document.documentElement.classList.add('js');</script>
+
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "LocalBusiness",
+  "name": "Torres G. Arquitectura",
+  "description": "Despacho de arquitectura especializado en el confort y la ergonomía: proyecto arquitectónico, asesoría, planos, renders y construcción.",
+  "telephone": "+52 55 7559 6425",
+  "email": "jenriquetorres.39@gmail.com",
+  "logo": "assets/logo-rojo.png",
+  "image": "assets/img/02-485794924-986688446904642-77662857302313.jpg",
+  "sameAs": ["https://www.instagram.com/torres_g_arq", "https://www.facebook.com/TorresGArq"]
+}
+</script>
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "¿Por dónde empiezo si voy a construir?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Escríbenos por WhatsApp: te asesoramos y realizamos los planos de tu futuro patrimonio." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hacen el proyecto y también la construcción?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí. Proyectamos y construimos." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Puedo ver mi espacio antes de que se construya?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí: trabajamos con renders y vistas en planta para que lo veas y lo ajustemos juntos." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Hacen remodelaciones?",
+      "acceptedAnswer": { "@type": "Answer", "text": "Sí, por ejemplo remodelación de baños y otros espacios." }
+    },
+    {
+      "@type": "Question",
+      "name": "¿Cuál es su horario de atención?",
+      "acceptedAnswer": { "@type": "Answer", "text": "De 9:00 a 17:00 h." }
+    }
+  ]
+}
+</script>
+</head>
+<body>
+<a class="skip" href="#contenido">Saltar al contenido</a>
+
+<!-- ============ CARGADOR ============ -->
+<div id="cargador" aria-hidden="true">
+  <div class="cg-per cg-top"></div>
+  <div class="cg-per cg-bot"></div>
+  <div class="cg-centro">
+    <div class="cg-mono">
+      <span class="mono cg-base"></span>
+      <span class="cg-rev"><span class="mono cg-rojo"></span></span>
+    </div>
+    <div class="cg-cont"><span id="cgNum">000</span><small>%</small></div>
+    <div class="cg-cota"><i></i><span>TRAZANDO PLANO</span></div>
+  </div>
+</div>
+
+<div class="progreso" aria-hidden="true"><i id="progBarra"></i></div>
+<div class="regla" aria-hidden="true"><i id="reglaPunto"></i></div>
+<div class="mira" aria-hidden="true" id="mira"><i></i><i></i><b></b></div>
+
+<!-- ============ ENCABEZADO ============ -->
+<header class="cab" id="cab">
+  <div class="cab-in">
+    <a class="cab-logo" href="#inicio" aria-label="Torres G. Arquitectura, ir al inicio">
+      <img class="logo-c" src="assets/logo-rojo.png" width="700" height="138" alt="Torres G. Arquitectura">
+      <img class="logo-b" src="assets/logo-blanco.png" width="700" height="138" alt="" aria-hidden="true">
+    </a>
+    <nav class="cab-nav" aria-label="Principal">
+      <a href="#servicios">Servicios</a>
+      <a href="#proceso">Proceso</a>
+      <a href="#proyectos">Proyectos</a>
+      <a href="#despacho">Despacho</a>
+      <a href="#contacto">Contacto</a>
+    </nav>
+    <a class="btn btn-negro cab-cta" href="#contacto" data-wa="Hola, quiero mi proyecto. Vi su página web y me gustaría platicar.">Quiero mi proyecto</a>
+    <button class="burger" id="burger" type="button" aria-expanded="false" aria-controls="menu" aria-label="Abrir menú"><i></i><i></i></button>
+  </div>
+</header>
+
+<div class="menu" id="menu" aria-hidden="true">
+  <nav aria-label="Menú móvil">
+    <a href="#servicios" style="--i:0">Servicios</a>
+    <a href="#proceso" style="--i:1">Proceso</a>
+    <a href="#proyectos" style="--i:2">Proyectos</a>
+    <a href="#despacho" style="--i:3">Despacho</a>
+    <a href="#contacto" style="--i:4">Contacto</a>
+  </nav>
+  <a class="btn btn-rojo menu-cta" href="#contacto" data-wa="Hola, quiero mi proyecto. Vi su página web y me gustaría platicar.">Quiero mi proyecto</a>
+</div>
+
+<main id="contenido">
+
+<!-- ============ 4.1 HERO ============ -->
+<section class="hero" id="inicio" aria-labelledby="h1">
+  <canvas class="hero-grid" id="heroGrid" aria-hidden="true"></canvas>
+  <div class="hero-visual" id="heroVisual" aria-hidden="true">
+    <canvas id="heroCasa"></canvas>
+    <span class="cota-f" data-v="a">EJE A</span>
+    <span class="cota-f" data-v="b">EJE B</span>
+    <span class="cota-f" data-v="c">N+0.00</span>
+    <span class="cota-f" data-v="d">CORTE A–A</span>
+  </div>
+  <div class="hero-texto" id="heroTexto">
+    <p class="etq"><i class="punto"></i>TORRES G. ARQUITECTURA · PROYECTO + CONSTRUCCIÓN</p>
+    <h1 id="h1">
+      <span class="ln"><span style="--l:0">Diseñamos el</span></span>
+      <span class="ln"><span style="--l:1">espacio donde</span></span>
+      <span class="ln"><span style="--l:2">vas a vivir</span></span>
+      <span class="ln"><span style="--l:3"><em class="mejor">mejor.</em></span></span>
+    </h1>
+    <p class="hero-sub">Proyecto arquitectónico y construcción con una obsesión: que cada espacio sea cómodo, funcional y ergonómico para ti.</p>
+    <div class="hero-btns">
+      <a class="btn btn-rojo" href="#contacto" data-wa="Hola, quiero mi proyecto. Vi su página web y me gustaría platicar."><span>Quiero mi proyecto</span><svg class="fl" viewBox="0 0 24 24" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2"/></svg></a>
+      <a class="btn btn-linea" href="#proceso"><span>Ver cómo trabajamos</span></a>
+    </div>
+    <ul class="micro">
+      <li><i class="punto"></i>Confort</li>
+      <li><i class="punto"></i>Ergonomía</li>
+      <li><i class="punto"></i>Funcionalidad</li>
+    </ul>
+  </div>
+  <a class="desliza" href="#manifiesto" aria-label="Desliza para continuar"><span>Desliza</span><i></i></a>
+  <div class="marq marq-hero" aria-hidden="true">
+    <div class="marq-pista"><span>PROYECTO · CONSTRUCCIÓN · CONFORT · ERGONOMÍA · ASESORÍA · PLANOS · REMODELACIÓN ·&nbsp;</span><span>PROYECTO · CONSTRUCCIÓN · CONFORT · ERGONOMÍA · ASESORÍA · PLANOS · REMODELACIÓN ·&nbsp;</span></div>
+  </div>
+</section>
+
+<!-- ============ 4.2 MANIFIESTO ============ -->
+<section class="escena manif" id="manifiesto" data-escena="manifiesto" style="--h:220" aria-labelledby="manif-t">
+  <div class="pin">
+    <span class="manif-mono mono" aria-hidden="true"></span>
+    <div class="wrap">
+      <p class="etq" id="manif-t">01 — MANIFIESTO</p>
+      <p class="manif-texto" id="manifTexto">Una casa no se mide en metros: se mide en cómo se vive. Por eso proyectamos cada espacio pensando en tu <mark class="hl">confort</mark> y tu <mark class="hl">ergonomía</mark>, y lo construimos para que se sienta tan bien como se ve en el plano.</p>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.3 SERVICIOS ============ -->
+<section class="serv" id="servicios" aria-labelledby="serv-t">
+  <div class="wrap">
+    <div class="serv-cab">
+      <p class="etq rv"><span class="cota-l">02 — SERVICIOS</span></p>
+      <h2 id="serv-t" class="rv" data-split>Dos disciplinas. Una sola mano.</h2>
+      <p class="lead rv" style="--d:.1s">Del primer trazo a la última pared: te acompañamos en todo el camino.</p>
+    </div>
+    <div class="paneles">
+      <article class="panel panel-1 rv" id="panel1" aria-labelledby="p1-t">
+        <div class="cortina"><div class="cortina-i panel-fondo">
+          <div class="panel-in" data-tilt="3">
+            <span class="num-g" aria-hidden="true">01</span>
+            <p class="etq">PROYECCIÓN</p>
+            <h3 id="p1-t">Proyección de proyectos arquitectónicos</h3>
+            <p>Partimos de cómo vives, no de una plantilla. Distribuciones, fachadas, planos y renders pensados para que cada espacio sea cómodo, funcional y ergonómico.</p>
+            <ul class="lista">
+              <li>Asesoría inicial</li>
+              <li>Planos arquitectónicos</li>
+              <li>Renders y visualización</li>
+            </ul>
+            <a class="btn btn-rojo" href="#contacto" data-wa="Hola, quiero planear mi proyecto arquitectónico. Me gustaría recibir asesoría."><span>Quiero planear mi proyecto</span></a>
+            <svg class="panel-svg" viewBox="0 0 400 300" role="img" aria-label="Planta arquitectónica dibujada con líneas">
+              <g fill="none" stroke="currentColor" stroke-width="2">
+                <rect class="tr" pathLength="1" x="20" y="20" width="360" height="260"/>
+                <path class="tr" pathLength="1" d="M200 20V160M200 160H380M110 150V280M290 160V280M20 150H110"/>
+                <path class="tr" pathLength="1" d="M200 95A30 30 0 0 0 170 125M200 95V125" stroke-width="1.4"/>
+                <path class="tr" pathLength="1" d="M110 215A28 28 0 0 1 138 243M110 215V243" stroke-width="1.4"/>
+                <path class="tr" pathLength="1" d="M290 225A28 28 0 0 0 318 197M290 225H318" stroke-width="1.4"/>
+                <rect class="tr" pathLength="1" x="40" y="40" width="70" height="60" stroke-width="1.2"/>
+                <circle class="tr" pathLength="1" cx="290" cy="90" r="22" stroke-width="1.2"/>
+                <rect class="tr" pathLength="1" x="225" y="195" width="55" height="26" stroke-width="1.2"/>
+                <rect class="tr" pathLength="1" x="40" y="200" width="50" height="60" stroke-width="1.2"/>
+              </g>
+              <circle r="5" fill="#E1131B"><animateMotion dur="9s" repeatCount="indefinite" path="M20 20H380V280H20Z"/></circle>
+            </svg>
+          </div>
+        </div></div>
+      </article>
+
+      <article class="panel panel-2 rv" id="panel2" style="--d:.12s" aria-labelledby="p2-t">
+        <div class="cortina"><div class="cortina-i panel-fondo">
+          <div class="panel-in" data-tilt="3">
+            <span class="num-g" aria-hidden="true">02</span>
+            <p class="etq">CONSTRUCCIÓN</p>
+            <h3 id="p2-t">Construcción</h3>
+            <p>Llevamos el proyecto a la obra con la misma mano que lo diseñó, para que lo construido sea lo que imaginaste.</p>
+            <ul class="lista">
+              <li>Obra nueva</li>
+              <li>Remodelación</li>
+              <li>Seguimiento del proyecto</li>
+            </ul>
+            <a class="btn btn-rojo" href="#contacto" data-wa="Hola, quiero construir con ustedes. Me gustaría platicar sobre mi proyecto."><span>Quiero construir con ustedes</span></a>
+            <svg class="panel-svg" viewBox="0 0 400 300" role="img" aria-label="Muro de ladrillo que se levanta y grúa dibujada con líneas">
+              <rect class="muro-base" x="30" y="60" width="240" height="224" fill="none" stroke="currentColor" stroke-opacity=".25" stroke-width="1"/>
+              <g id="muroLadrillos" fill="none" stroke="currentColor" stroke-width="1.2"></g>
+              <g class="grua" fill="none" stroke="currentColor" stroke-width="1.6">
+                <path d="M330 284V40M345 284V40M330 70H345M330 100H345M330 130H345M330 160H345M330 190H345M330 220H345M330 250H345M322 40H395M338 40L370 14L395 40M322 40L338 14M360 40V80M356 80H364V92H356Z"/>
+                <path d="M300 40H322" />
+              </g>
+            </svg>
+          </div>
+        </div></div>
+      </article>
+    </div>
+  </div>
+  <div class="chips marq" aria-label="Lo que incluye">
+    <div class="marq-pista">
+      <span class="chip">Asesoría y planos de tu futuro patrimonio</span><span class="chip">Remodelación de baños y espacios</span><span class="chip">Renders antes de construir</span>
+      <span class="chip" aria-hidden="true">Asesoría y planos de tu futuro patrimonio</span><span class="chip" aria-hidden="true">Remodelación de baños y espacios</span><span class="chip" aria-hidden="true">Renders antes de construir</span>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.4 PROCESO ============ -->
+<section class="escena proceso" id="proceso" data-escena="proceso" style="--h:420" aria-labelledby="proc-t">
+  <div class="pin">
+    <div class="pr-canvas">
+      <canvas id="casaProc" aria-hidden="true"></canvas>
+      <span class="pr-etapa" id="prEtapa">ETAPA 01 / 04</span>
+    </div>
+    <div class="pr-pasos">
+      <p class="etq">03 — PROCESO</p>
+      <h2 id="proc-t">Del trazo a la obra</h2>
+      <div class="pasos" id="pasos">
+        <article class="paso" data-i="0"><span class="paso-n">01</span><h3>Escuchamos</h3><p>Platicamos por WhatsApp sobre tu terreno, tu idea y lo que necesitas. Tú cuentas, nosotros ordenamos.</p></article>
+        <article class="paso" data-i="1"><span class="paso-n">02</span><h3>Proyectamos</h3><p>Planos, distribución y renders para que veas tu espacio antes de construirlo.</p></article>
+        <article class="paso" data-i="2"><span class="paso-n">03</span><h3>Afinamos</h3><p>Ajustamos el proyecto contigo hasta que cada rincón sea cómodo y ergonómico.</p></article>
+        <article class="paso" data-i="3"><span class="paso-n">04</span><h3>Construimos</h3><p>Llevamos el proyecto a la obra para que se convierta en el lugar que imaginaste.</p></article>
+      </div>
+      <div class="pr-barra" aria-hidden="true"><i></i><i></i><i></i><i></i></div>
+      <a class="btn btn-rojo" href="#contacto" data-wa="Hola, quiero empezar con la asesoría para mi proyecto."><span>Estoy listo para el paso 01</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.5 MÍRALO ANTES ============ -->
+<section class="escena exp" id="exp" data-escena="exp" style="--h:240" aria-labelledby="exp-t">
+  <div class="pin">
+    <div class="marco">
+      <img src="assets/img/06-772783092-18014765396926843-706022160494.jpg" width="640" height="360" loading="lazy" alt="Render de vivienda contemporánea de dos niveles con volumen superior en voladizo y ventanales de piso a techo">
+      <span class="velo-lineas" aria-hidden="true"></span>
+      <span class="velo-grano" aria-hidden="true"></span>
+      <span class="velo-vineta" aria-hidden="true"></span>
+      <span class="esq esq-1"></span><span class="esq esq-2"></span><span class="esq esq-3"></span><span class="esq esq-4"></span>
+      <div class="punto-int" style="left:55%;top:36%"><i></i><span>Volumen superior en voladizo</span></div>
+      <div class="punto-int" style="left:66%;top:56%"><i></i><span>Ventanales de piso a techo</span></div>
+      <div class="punto-int" style="left:30%;top:80%"><i></i><span>Jardín y acceso a nivel</span></div>
+      <p class="leyenda">RENDER · VIVIENDA CONTEMPORÁNEA</p>
+    </div>
+    <div class="exp-texto">
+      <p class="etq">04 — VISUALIZACIÓN</p>
+      <h2 id="exp-t">Míralo antes de construirlo.</h2>
+    </div>
+    <a class="btn btn-rojo exp-cta" href="#contacto" data-wa="Hola, quiero ver mi casa así. Me gustaría un render de mi proyecto."><span>Quiero ver mi casa así</span></a>
+  </div>
+</section>
+
+<!-- ============ 4.6 PORTAFOLIO ============ -->
+<section class="port" id="proyectos" data-escena="port" aria-labelledby="port-t">
+  <div class="pin">
+    <div class="port-pista" id="portPista">
+      <article class="tj tj-intro">
+        <p class="etq">05 — PORTAFOLIO</p>
+        <h2 id="port-t">Archivo de proyectos</h2>
+        <p>Espacios que hemos proyectado: de interiores a vivienda y espacios recreativos.</p>
+        <p class="contador"><span id="portN">01</span> / 05</p>
+        <p class="arrastra">Desliza →</p>
+      </article>
+      <article class="tj tj-a" data-px>
+        <div class="tj-foto"><img src="assets/img/07-681668985-18000378296926843-492292668538.jpg" width="640" height="480" loading="lazy" alt="Render interior de un salón de eventos con iluminación cálida" style="object-position:50% 50%"><span class="velo-grano"></span><span class="esq esq-1"></span><span class="esq esq-2"></span><span class="esq esq-3"></span><span class="esq esq-4"></span></div>
+        <p class="tj-idx">P—01</p>
+        <h3>Salón de eventos</h3><p class="tj-tipo">Render interior</p>
+        <a class="btn btn-rojo btn-s tj-btn" href="#contacto" data-wa="Hola, vi el proyecto “Salón de eventos” y quiero algo así."><span>Quiero algo así</span></a>
+      </article>
+      <article class="tj tj-b" data-px>
+        <div class="tj-foto"><img src="assets/img/08-571831997-17980167947926843-678754402858.jpg" width="640" height="480" loading="lazy" alt="Render interior de una recámara principal con vestidor" style="object-position:50% 60%;top:-9%;height:109%"><span class="velo-grano"></span><span class="esq esq-1"></span><span class="esq esq-2"></span><span class="esq esq-3"></span><span class="esq esq-4"></span></div>
+        <p class="tj-idx">P—02</p>
+        <h3>Recámara principal</h3><p class="tj-tipo">Render interior</p>
+        <a class="btn btn-rojo btn-s tj-btn" href="#contacto" data-wa="Hola, vi el proyecto “Recámara principal” y quiero algo así."><span>Quiero algo así</span></a>
+      </article>
+      <article class="tj tj-a" data-px>
+        <div class="tj-foto"><img src="assets/img/09-838514712-18023357321926843-730486481822.jpg" width="640" height="560" loading="lazy" alt="Remodelación de baño con madera y mármol, vista interior" style="object-position:50% 55%"><span class="velo-grano"></span><span class="esq esq-1"></span><span class="esq esq-2"></span><span class="esq esq-3"></span><span class="esq esq-4"></span></div>
+        <p class="tj-idx">P—03</p>
+        <h3>Remodelación de baño</h3><p class="tj-tipo">Madera y mármol</p>
+        <a class="btn btn-rojo btn-s tj-btn" href="#contacto" data-wa="Hola, vi el proyecto “Remodelación de baño” y quiero algo así."><span>Quiero algo así</span></a>
+      </article>
+      <article class="tj tj-b" data-px>
+        <div class="tj-foto"><img src="assets/img/10-764637276-1057760950093655-3247493704386.jpg" width="640" height="456" loading="lazy" alt="Vista aérea de un espacio deportivo y recreativo" style="object-position:50% 50%"><span class="velo-grano"></span><span class="esq esq-1"></span><span class="esq esq-2"></span><span class="esq esq-3"></span><span class="esq esq-4"></span></div>
+        <p class="tj-idx">P—04</p>
+        <h3>Espacio deportivo</h3><p class="tj-tipo">Vista aérea</p>
+        <a class="btn btn-rojo btn-s tj-btn" href="#contacto" data-wa="Hola, vi el proyecto “Espacio deportivo” y quiero algo así."><span>Quiero algo así</span></a>
+      </article>
+      <article class="tj tj-a" data-px>
+        <div class="tj-foto"><img src="assets/img/05-840094860-18023357345926843-284608232657.jpg" width="590" height="335" loading="lazy" alt="Vista cenital en planta de un baño, render" style="object-position:50% 50%"><span class="velo-grano"></span><span class="esq esq-1"></span><span class="esq esq-2"></span><span class="esq esq-3"></span><span class="esq esq-4"></span></div>
+        <p class="tj-idx">P—05</p>
+        <h3>Baño en planta</h3><p class="tj-tipo">Vista cenital</p>
+        <a class="btn btn-rojo btn-s tj-btn" href="#contacto" data-wa="Hola, vi el proyecto “Baño en planta” y quiero algo así."><span>Quiero algo así</span></a>
+      </article>
+      <article class="tj tj-cierre">
+        <h3>¿El siguiente es el tuyo?</h3>
+        <a class="btn btn-blanco" href="#contacto" data-wa="Hola, estoy listo, quiero hablar de mi proyecto."><span>Estoy listo, hablemos</span></a>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.7 UN BAÑO, DOS MIRADAS ============ -->
+<section class="escena bano" id="bano" data-escena="bano" style="--h:200" aria-labelledby="bano-t">
+  <div class="pin">
+    <div class="bano-marco">
+      <div class="bano-base"><img src="assets/img/05-840094860-18023357345926843-284608232657.jpg" width="590" height="335" loading="lazy" alt="Baño en vista de planta, render cenital"></div>
+      <div class="bano-top"><img src="assets/img/09-838514712-18023357321926843-730486481822.jpg" width="640" height="560" loading="lazy" alt="Mismo baño en vista interior con madera y mármol"></div>
+      <span class="bano-haz" aria-hidden="true"></span>
+      <span class="velo-grano" aria-hidden="true"></span>
+      <span class="esq esq-1"></span><span class="esq esq-2"></span><span class="esq esq-3"></span><span class="esq esq-4"></span>
+      <p class="bano-rotulo" id="banoRotulo">VISTA EN PLANTA</p>
+    </div>
+    <div class="bano-texto">
+      <p class="etq">06 — PLANO A ESPACIO</p>
+      <h2 id="bano-t">Un baño, dos miradas.</h2>
+      <p>Primero el plano, para acomodar cada elemento. Después la vista, para sentirlo. Así revisamos la ergonomía antes de poner un solo azulejo.</p>
+      <a class="btn btn-rojo" href="#contacto" data-wa="Hola, quiero ver mi espacio así: en planta y en vista interior."><span>Quiero ver mi espacio así</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.8 PILARES ============ -->
+<section class="pilares" id="pilares" data-flujo aria-labelledby="pil-t">
+  <div class="pil-fondo" aria-hidden="true"></div>
+  <span class="pil-palabra" aria-hidden="true">ERGONOMÍA</span>
+  <div class="wrap pil-wrap">
+    <p class="etq etq-c rv">07 — NUESTRA ESPECIALIDAD</p>
+    <h2 id="pil-t" class="rv" data-split>Confort. Ergonomía. Funcionalidad.</h2>
+    <div class="pil-grid">
+      <article class="pilar rv" data-tilt="4">
+        <span class="mono-n">01</span>
+        <svg viewBox="0 0 200 140" role="img" aria-label="Ventana en planta con rayos de luz y arco solar">
+          <g fill="none" stroke="#fff" stroke-width="1.5" stroke-opacity=".8">
+            <rect x="60" y="70" width="80" height="50"/><path d="M60 95H140M100 70V120"/>
+            <path d="M20 60A80 80 0 0 1 180 60" stroke-dasharray="3 5" stroke-opacity=".4"/>
+          </g>
+          <g class="rayos" fill="none" stroke="#FF3B43" stroke-width="1.6" stroke-linecap="round">
+            <path d="M40 20L75 68M70 14L95 66M100 10L115 66M130 14L135 66"/>
+          </g>
+          <circle class="sol" cx="40" cy="38" r="7" fill="#FF3B43"/>
+        </svg>
+        <h3>Confort</h3>
+        <p>Luz, aire y proporción. Espacios en los que da gusto estar todos los días.</p>
+      </article>
+      <article class="pilar rv" data-tilt="4" style="--d:.1s">
+        <span class="mono-n">02</span>
+        <svg viewBox="0 0 200 140" role="img" aria-label="Figura humana de líneas con cotas de alcance, altura y paso libre">
+          <g fill="none" stroke="#fff" stroke-width="1.6" stroke-opacity=".85" stroke-linecap="round">
+            <circle cx="100" cy="34" r="9"/><path d="M100 43V86M100 55L80 76M100 55L122 74M100 86L88 120M100 86L114 120"/>
+          </g>
+          <g class="cota-p" fill="none" stroke="#FF3B43" stroke-width="1.4">
+            <path d="M150 24V122"/><path d="M144 24H156M144 122H156"/>
+            <path d="M52 62A52 52 0 0 0 78 100" />
+            <path d="M82 130H118"/><path d="M82 125V135M118 125V135"/>
+          </g>
+          <g font-family="JetBrains Mono, monospace" font-size="7" fill="#fff" fill-opacity=".7">
+            <text x="156" y="76">ALTURA</text><text x="8" y="58">ALCANCE</text><text x="84" y="140">PASO LIBRE</text>
+          </g>
+        </svg>
+        <h3>Ergonomía</h3>
+        <p>Alturas, pasos y distancias pensados para el cuerpo que los usa.</p>
+      </article>
+      <article class="pilar rv" data-tilt="4" style="--d:.2s">
+        <span class="mono-n">03</span>
+        <svg viewBox="0 0 200 140" role="img" aria-label="Planta con ruta de circulación punteada">
+          <g fill="none" stroke="#fff" stroke-width="1.5" stroke-opacity=".8">
+            <rect x="20" y="15" width="160" height="110"/><path d="M90 15V70M90 70H180M60 70V125M20 70H60"/>
+          </g>
+          <path class="ruta" d="M35 100L35 45L75 45L75 85L125 85L125 40L165 40" fill="none" stroke="#FF3B43" stroke-width="2.2" stroke-linecap="round"/>
+          <circle cx="165" cy="40" r="4" fill="#FF3B43"/>
+        </svg>
+        <h3>Funcionalidad</h3>
+        <p>Cada metro con un propósito: recorridos claros, sin vueltas de más.</p>
+      </article>
+    </div>
+    <p class="pil-frase rv">Nuestra especialidad: el confort y la ergonomía en cada espacio que se diseña para ti.</p>
+    <a class="btn btn-rojo rv" href="#contacto" data-wa="Hola, quiero un espacio así de cómodo. Me gustaría platicar de mi proyecto."><span>Quiero un espacio así de cómodo</span></a>
+  </div>
+</section>
+
+<!-- ============ 4.9 EL DESPACHO ============ -->
+<section class="desp" id="despacho" aria-labelledby="desp-t">
+  <div class="wrap desp-grid">
+    <div class="desp-visual rv">
+      <div class="desp-orbe" id="despOrbe">
+        <div class="desp-tarj"><div class="desp-tarj-i"><span class="mono" aria-hidden="true"></span></div></div>
+        <div class="orbita" aria-hidden="true">
+          <div class="co" style="--a:0deg"><div class="ci"><span>Proyecto</span></div></div>
+          <div class="co" style="--a:60deg"><div class="ci"><span>Construcción</span></div></div>
+          <div class="co" style="--a:120deg"><div class="ci"><span>Asesoría</span></div></div>
+          <div class="co" style="--a:180deg"><div class="ci"><span>Planos</span></div></div>
+          <div class="co" style="--a:240deg"><div class="ci"><span>Renders</span></div></div>
+          <div class="co" style="--a:300deg"><div class="ci"><span>Remodelación</span></div></div>
+        </div>
+      </div>
+    </div>
+    <div class="desp-texto">
+      <p class="etq rv">08 — EL DESPACHO</p>
+      <h2 id="desp-t" class="rv" data-split>Detrás de cada plano hay alguien que te escucha.</h2>
+      <p class="rv">Torres G. Arquitectura es un despacho de proyectos arquitectónicos especializado en el confort y la ergonomía de cada espacio. Al frente, el Arq. J. Enrique TG.</p>
+      <ul class="enlaces rv">
+        <li><a href="https://www.instagram.com/torres_g_arq" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="3" width="18" height="18" rx="5" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="12" cy="12" r="4" fill="none" stroke="currentColor" stroke-width="1.8"/><circle cx="17.2" cy="6.8" r="1.1" fill="currentColor"/></svg>Instagram @torres_g_arq</a></li>
+        <li><a href="https://www.facebook.com/TorresGArq" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M14 8h3V4h-3a4 4 0 0 0-4 4v2H7v4h3v7h4v-7h3l1-4h-4V8z" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round"/></svg>Facebook /TorresGArq</a></li>
+        <li><a href="mailto:jenriquetorres.39@gmail.com"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="2" fill="none" stroke="currentColor" stroke-width="1.8"/><path d="M3 7l9 6 9-6" fill="none" stroke="currentColor" stroke-width="1.8"/></svg>jenriquetorres.39@gmail.com</a></li>
+      </ul>
+      <a class="btn btn-negro rv" href="#contacto" data-wa="Hola, quiero hablar de mi proyecto con el despacho."><span>Hablemos de tu proyecto</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.10 FAQ ============ -->
+<section class="faq" id="faq" aria-labelledby="faq-t">
+  <div class="wrap faq-grid">
+    <div class="faq-cab">
+      <p class="etq rv">09 — PREGUNTAS FRECUENTES</p>
+      <h2 id="faq-t" class="rv" data-split>Dudas, resueltas.</h2>
+    </div>
+    <div class="faq-lista">
+      <div class="faq-item rv">
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa1" id="fq1"><span>¿Por dónde empiezo si voy a construir?</span><i aria-hidden="true"></i></button></h3>
+        <div class="faq-a" id="fa1" role="region" aria-labelledby="fq1"><div><p>Escríbenos por WhatsApp: te asesoramos y realizamos los planos de tu futuro patrimonio.</p></div></div>
+      </div>
+      <div class="faq-item rv">
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa2" id="fq2"><span>¿Hacen el proyecto y también la construcción?</span><i aria-hidden="true"></i></button></h3>
+        <div class="faq-a" id="fa2" role="region" aria-labelledby="fq2"><div><p>Sí. Proyectamos y construimos.</p></div></div>
+      </div>
+      <div class="faq-item rv">
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa3" id="fq3"><span>¿Puedo ver mi espacio antes de que se construya?</span><i aria-hidden="true"></i></button></h3>
+        <div class="faq-a" id="fa3" role="region" aria-labelledby="fq3"><div><p>Sí: trabajamos con renders y vistas en planta para que lo veas y lo ajustemos juntos.</p></div></div>
+      </div>
+      <div class="faq-item rv">
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa4" id="fq4"><span>¿Hacen remodelaciones?</span><i aria-hidden="true"></i></button></h3>
+        <div class="faq-a" id="fa4" role="region" aria-labelledby="fq4"><div><p>Sí, por ejemplo remodelación de baños y otros espacios.</p></div></div>
+      </div>
+      <div class="faq-item rv">
+        <h3><button type="button" class="faq-q" aria-expanded="false" aria-controls="fa5" id="fq5"><span>¿Cuál es su horario de atención?</span><i aria-hidden="true"></i></button></h3>
+        <div class="faq-a" id="fa5" role="region" aria-labelledby="fq5"><div><p>De 9:00 a 17:00 h.</p></div></div>
+      </div>
+      <a class="btn btn-negro rv" href="#contacto" data-wa="Hola, tengo una duda sobre mi proyecto y quiero resolverla por aquí."><span>Resuelve tu duda por WhatsApp</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- ============ 4.11 BANDA CTA ============ -->
+<section class="banda" id="banda" aria-labelledby="banda-t">
+  <div class="banda-fondo" aria-hidden="true"></div>
+  <div class="banda-rejilla" aria-hidden="true"></div>
+  <div class="marq marq-banda" aria-hidden="true"><div class="marq-pista"><span>¿LISTO PARA CONSTRUIR? · ¿LISTO PARA CONSTRUIR? · ¿LISTO PARA CONSTRUIR? ·&nbsp;</span><span>¿LISTO PARA CONSTRUIR? · ¿LISTO PARA CONSTRUIR? · ¿LISTO PARA CONSTRUIR? ·&nbsp;</span></div></div>
+  <div class="wrap banda-in">
+    <h2 id="banda-t" class="rv">Tu proyecto empieza con una conversación.</h2>
+    <a class="btn btn-blanco btn-g magnetico rv" href="#contacto" data-wa="Hola, estoy listo, quiero mi proyecto."><span>Estoy listo, quiero mi proyecto</span></a>
+  </div>
+</section>
+
+<!-- ============ 4.12 CONTACTO ============ -->
+<section class="cont" id="contacto" aria-labelledby="cont-t">
+  <div class="wrap cont-grid">
+    <div class="cont-form">
+      <p class="etq rv">10 — CONTACTO</p>
+      <h2 id="cont-t" class="rv" data-split>Cuéntanos qué quieres construir.</h2>
+      <form id="formContacto" class="form rv" novalidate>
+        <div class="campo">
+          <input type="text" id="fNombre" name="nombre" placeholder=" " autocomplete="name" required aria-describedby="eNombre">
+          <label for="fNombre">Nombre</label><i class="campo-l" aria-hidden="true"></i>
+          <p class="err" id="eNombre" aria-live="polite"></p>
+        </div>
+        <fieldset class="tipos">
+          <legend>¿Qué necesitas?</legend>
+          <label><input type="radio" name="tipo" value="Proyecto arquitectónico" checked><span>Proyecto arquitectónico</span></label>
+          <label><input type="radio" name="tipo" value="Construcción"><span>Construcción</span></label>
+          <label><input type="radio" name="tipo" value="Remodelación"><span>Remodelación</span></label>
+          <label><input type="radio" name="tipo" value="Aún no lo sé"><span>Aún no lo sé</span></label>
+        </fieldset>
+        <div class="campo">
+          <textarea id="fMensaje" name="mensaje" rows="4" placeholder=" "></textarea>
+          <label for="fMensaje">Platícanos de tu terreno o tu idea</label><i class="campo-l" aria-hidden="true"></i>
+        </div>
+        <button class="btn btn-rojo btn-g" type="submit" id="fEnviar"><span>Estoy listo: enviar por WhatsApp</span></button>
+        <p class="form-nota" id="formNota" aria-live="polite"></p>
+      </form>
+    </div>
+    <aside class="cont-tarj rv" aria-label="Datos de contacto">
+      <p class="etq">HORARIO DE ATENCIÓN</p>
+      <p class="horario">9:00 a 17:00 h</p>
+      <ul class="cont-datos">
+        <li><span class="mono-n">WhatsApp</span><a href="#contacto" data-wa="Hola, vi su página web y quiero información sobre mi proyecto." id="telLink">55 7559 6425</a></li>
+        <li><span class="mono-n">Correo</span><a href="mailto:jenriquetorres.39@gmail.com">jenriquetorres.39@gmail.com</a></li>
+        <li><span class="mono-n">Instagram</span><a href="https://www.instagram.com/torres_g_arq" target="_blank" rel="noopener">@torres_g_arq</a></li>
+        <li><span class="mono-n">Facebook</span><a href="https://www.facebook.com/TorresGArq" target="_blank" rel="noopener">/TorresGArq</a></li>
+      </ul>
+    </aside>
+  </div>
+</section>
+
+</main>
+
+<!-- ============ 4.13 FOOTER ============ -->
+<footer class="pie" id="pie">
+  <div class="pie-fondo" aria-hidden="true"></div>
+  <div class="wrap">
+    <div class="pie-logo rv"><div class="cortina"><img class="cortina-i" src="assets/logo-blanco.png" width="700" height="138" loading="lazy" alt="Torres G. Arquitectura"></div></div>
+    <div class="pie-cols">
+      <nav aria-label="Pie de página">
+        <h2>Navegación</h2>
+        <a href="#servicios">Servicios</a><a href="#proceso">Proceso</a><a href="#proyectos">Proyectos</a><a href="#despacho">Despacho</a><a href="#contacto">Contacto</a>
+      </nav>
+      <div>
+        <h2>Contacto</h2>
+        <p>Horario: 9:00 a 17:00 h</p>
+        <a href="#contacto" data-wa="Hola, vi su página web y quiero información sobre mi proyecto.">WhatsApp 55 7559 6425</a>
+        <a href="mailto:jenriquetorres.39@gmail.com">jenriquetorres.39@gmail.com</a>
+      </div>
+      <div>
+        <h2>Redes</h2>
+        <a href="https://www.instagram.com/torres_g_arq" target="_blank" rel="noopener">Instagram</a>
+        <a href="https://www.facebook.com/TorresGArq" target="_blank" rel="noopener">Facebook</a>
+      </div>
+    </div>
+    <p class="telon" aria-hidden="true">TRAZO · ESPACIO · OBRA</p>
+    <div class="pie-fin">
+      <p>© Torres G. Arquitectura. Todos los derechos reservados.</p>
+      <button type="button" id="subir" class="subir">Subir ↑</button>
+    </div>
+  </div>
+</footer>
+
+<a class="wa-flot" id="waFlot" href="#contacto" data-wa="Hola, vi su página web y quiero información sobre mi proyecto." aria-label="Escribir por WhatsApp">
+  <span class="wa-etq">Escríbenos</span>
+  <span class="wa-ico"><i class="wa-pulso"></i><svg viewBox="0 0 32 32" aria-hidden="true"><path fill="#fff" d="M16 3C9 3 3.4 8.6 3.4 15.5c0 2.4.7 4.7 1.9 6.600L3.3 29l7.100-1.900c1.800 1 3.800 1.500 5.600 1.500 6.900 0 12.600-5.600 12.600-12.500C28.600 8.600 22.900 3 16 3zm0 22.900c-1.800 0-3.600-.5-5.100-1.400l-.4-.2-4.200 1.100 1.100-4.100-.3-.4a10.200 10.200 0 0 1-1.600-5.400C5.500 9.900 10.200 5.300 16 5.300s10.500 4.600 10.500 10.200S21.800 25.900 16 25.900zm5.800-7.600c-.3-.2-1.900-.9-2.200-1-.3-.1-.5-.2-.7.200-.2.300-.8 1-1 1.200-.2.200-.4.200-.7.100-.3-.2-1.400-.5-2.600-1.600-1-.9-1.600-1.900-1.800-2.200-.2-.3 0-.5.100-.7l.5-.6c.2-.2.200-.3.300-.5.100-.2.100-.4 0-.6l-1-2.300c-.2-.6-.5-.5-.7-.5h-.6c-.2 0-.6.100-.9.400-.3.300-1.200 1.200-1.200 2.800s1.200 3.300 1.400 3.500c.2.200 2.400 3.700 5.800 5.100 3.400 1.400 3.400.9 4 .8.600-.1 1.900-.8 2.200-1.500.3-.8.300-1.400.2-1.500-.1-.2-.3-.2-.6-.4z"/></svg></span>
+</a>
+
+<script src="script.js" defer></script>
+</body>
+</html>
