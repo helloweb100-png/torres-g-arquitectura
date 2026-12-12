@@ -702,6 +702,19 @@ function abrirWhatsApp(texto) {
     }, { passive: true });
   });
 
+  /* ---------- Recorrido virtual: el video solo se descarga al pulsar play ---------- */
+  const recV = $('#recorridoVideo'), recB = $('#recPlay'), recF = $('#recVideo');
+  if (recV && recB && recF) {
+    recB.addEventListener('click', () => {
+      recF.classList.add('on');
+      recV.preload = 'auto';
+      const p = recV.play();
+      if (p && p.catch) p.catch(() => { /* el usuario puede usar los controles nativos */ });
+      recV.focus({ preventScroll: true });
+    });
+    recV.addEventListener('play', () => recF.classList.add('on'));
+  }
+
   /* ---------- Subir ---------- */
   const subir = $('#subir');
   if (subir) subir.addEventListener('click', () => window.scrollTo({ top: 0, behavior: rm ? 'auto' : 'smooth' }));
