@@ -357,24 +357,51 @@
 <section class="rec" id="recorrido" aria-labelledby="rec-t">
   <div class="rec-in">
     <div class="rec-cab">
-      <p class="etq">06 — RECORRIDO VIRTUAL</p>
+      <p class="etq">06 — RECORRIDOS VIRTUALES</p>
       <h2 id="rec-t">Míralo en movimiento.</h2>
-      <p>Un recorrido virtual por un complejo deportivo, para ver el proyecto completo antes de construirlo: canchas, gradas techadas, juegos infantiles y alberca techada.</p>
+      <p>Dos recorridos virtuales para ver un proyecto completo antes de construirlo: un complejo deportivo y una plaza pública.</p>
     </div>
-    <figure class="rec-video" id="recVideo">
+    <h3 class="rec-sub"><span>01</span> Recorrido virtual · Complejo deportivo</h3>
+    <figure class="rec-video">
       <video id="recorridoVideo" controls playsinline muted preload="none" poster="assets/video/recorrido-deportivo-poster.webp" width="1280" height="902" aria-label="Recorrido virtual de un complejo deportivo, sin audio">
         <source src="assets/video/recorrido-deportivo-movil.mp4" media="(max-width: 760px)" type="video/mp4">
         <source src="assets/video/recorrido-deportivo.mp4" type="video/mp4">
         Tu navegador no puede reproducir el video.
       </video>
-      <button type="button" class="rec-play" id="recPlay" aria-label="Reproducir el recorrido virtual del complejo deportivo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>Ver recorrido</span></button>
+      <button type="button" class="rec-play" aria-label="Reproducir el recorrido virtual del complejo deportivo"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>Ver recorrido</span></button>
       <span class="esq esq-1" aria-hidden="true"></span><span class="esq esq-2" aria-hidden="true"></span><span class="esq esq-3" aria-hidden="true"></span><span class="esq esq-4" aria-hidden="true"></span>
       <figcaption>Recorrido virtual · Complejo deportivo (render animado, sin audio)</figcaption>
     </figure>
-    <ul class="rec-lista" aria-label="Lo que se ve en el recorrido">
+    <div class="rec-frames" role="group" aria-label="Fotogramas del complejo deportivo">
+      <figure class="rec-fr"><img src="assets/img/render-deportivo-aerea.webp" width="1600" height="900" loading="lazy" alt="Render · Complejo deportivo: Vista aérea de las canchas de futbol rápido y la cancha de básquetbol"><figcaption>Vista aérea de las canchas</figcaption></figure>
+      <figure class="rec-fr"><img src="assets/img/render-deportivo-futbol.webp" width="1600" height="900" loading="lazy" alt="Render · Complejo deportivo: Canchas de futbol rápido con gradas"><figcaption>Canchas de futbol rápido con gradas</figcaption></figure>
+      <figure class="rec-fr"><img src="assets/img/render-deportivo-alberca-noche.webp" width="1600" height="900" loading="lazy" alt="Render · Complejo deportivo: Alberca techada de noche"><figcaption>Alberca techada de noche</figcaption></figure>
+      <figure class="rec-fr"><img src="assets/img/render-deportivo-alberca-dia.webp" width="1599" height="899" loading="lazy" alt="Render · Complejo deportivo: Alberca techada de día"><figcaption>Alberca techada de día</figcaption></figure>
+    </div>
+    <ul class="rec-lista" aria-label="Lo que se ve en el recorrido del complejo deportivo">
       <li>Acceso y estacionamiento</li><li>Cancha de pádel</li><li>Básquetbol con ciclovía</li><li>Futbol rápido</li><li>Gradas techadas</li><li>Juegos infantiles</li><li>Alberca techada</li>
     </ul>
     <a class="btn btn-rojo rec-cta" href="#contacto" data-wa="Hola, vi el recorrido virtual del complejo deportivo y quiero ver mi proyecto así."><span>Quiero ver mi proyecto así</span></a>
+
+    <div class="rec-2">
+      <div class="rec-2-txt">
+        <h3 class="rec-sub"><span>02</span> Recorrido virtual · Plaza pública</h3>
+        <p>Andadores con jardineras, torre de reloj, fuente y una gran cubierta tensada sobre estructura metálica de arcos.</p>
+        <ul class="rec-lista" aria-label="Lo que se ve en el recorrido de la plaza pública">
+          <li>Andadores con jardineras</li><li>Torre de reloj</li><li>Fuente</li><li>Cubierta tensada</li>
+        </ul>
+        <a class="btn btn-rojo rec-cta" href="#contacto" data-wa="Hola, vi el recorrido virtual de la plaza pública y quiero ver mi proyecto así."><span>Quiero ver mi proyecto así</span></a>
+      </div>
+      <figure class="rec-video rec-video-2">
+        <video id="recorridoPlaza" controls playsinline muted preload="none" poster="assets/video/recorrido-plaza-poster.webp" width="848" height="480" aria-label="Recorrido virtual de una plaza pública, sin audio">
+          <source src="assets/video/recorrido-plaza.mp4" type="video/mp4">
+          Tu navegador no puede reproducir el video.
+        </video>
+        <button type="button" class="rec-play" aria-label="Reproducir el recorrido virtual de la plaza pública"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5.5v13l11-6.5z"/></svg><span>Ver recorrido</span></button>
+        <span class="esq esq-1" aria-hidden="true"></span><span class="esq esq-2" aria-hidden="true"></span><span class="esq esq-3" aria-hidden="true"></span><span class="esq esq-4" aria-hidden="true"></span>
+        <figcaption>Recorrido virtual · Plaza pública (render animado, sin audio)</figcaption>
+      </figure>
+    </div>
   </div>
 </section>
 
@@ -389,13 +416,14 @@
     <div class="gal-panel" id="panel-proy">
       <h3 class="gal-sub"><span>01</span> Proyección <em>Renders</em></h3>
       <div class="gal-cols">
-        <figure class="gal-f dest"><img src="assets/img/render-edificio-palmeras.webp" width="1176" height="736" loading="lazy" alt="Render · Edificio con palmeras y acceso vehicular"><figcaption>Render · Edificio con palmeras y acceso vehicular</figcaption></figure>
+        <figure class="gal-f dest dest-t"><img src="assets/img/render-casa-contemporanea.webp" width="1600" height="900" loading="lazy" alt="Render · Casa contemporánea de dos niveles con auto en la calle"><figcaption>Render · Casa contemporánea de dos niveles con auto en la calle</figcaption></figure>
         <figure class="gal-f"><img src="assets/img/render-casa-techo-curvo.webp" width="1097" height="896" loading="lazy" style="object-position:50% 60%" alt="Render · Casa con techo curvo y escalera de piedra"><figcaption>Render · Casa con techo curvo y escalera de piedra</figcaption></figure>
         <figure class="gal-f"><img src="assets/img/render-sala-comedor.webp" width="1176" height="832" loading="lazy" alt="Render · Sala-comedor con barra y doble altura"><figcaption>Render · Sala-comedor con barra y doble altura</figcaption></figure>
+        <figure class="gal-f dest"><img src="assets/img/render-edificio-palmeras.webp" width="1176" height="736" loading="lazy" alt="Render · Edificio con palmeras y acceso vehicular"><figcaption>Render · Edificio con palmeras y acceso vehicular</figcaption></figure>
         <figure class="gal-f"><img src="assets/img/render-sala-interior.webp" width="1080" height="608" loading="lazy" alt="Render · Sala con pantalla y mesa de comedor"><figcaption>Render · Sala con pantalla y mesa de comedor</figcaption></figure>
         <figure class="gal-f"><img src="assets/img/render-doble-altura-escalera.webp" width="1438" height="1017" loading="lazy" alt="Render · Sala de doble altura vista desde la escalera"><figcaption>Render · Sala de doble altura vista desde la escalera</figcaption></figure>
         <figure class="gal-f"><img src="assets/img/render-bano-regadera.webp" width="1440" height="1260" loading="lazy" style="object-position:50% 40%" alt="Render · Baño con regadera, nicho y espejo redondo"><figcaption>Render · Baño con regadera, nicho y espejo redondo</figcaption></figure>
-        <figure class="gal-f"><img src="assets/img/render-recamara-cabecera-roja.webp" width="1024" height="1024" loading="lazy" style="object-position:50% 60%" alt="Render · Recámara blanca con cabecera roja"><figcaption>Render · Recámara blanca con cabecera roja</figcaption></figure>
+        <figure class="gal-f dest"><img src="assets/img/render-recamara-cabecera-roja.webp" width="1024" height="1024" loading="lazy" style="object-position:50% 60%" alt="Render · Recámara blanca con cabecera roja"><figcaption>Render · Recámara blanca con cabecera roja</figcaption></figure>
         <figure class="gal-f"><img src="assets/img/render-bano-espejo-tina.webp" width="1440" height="1440" loading="lazy" style="object-position:50% 40%" alt="Render · Baño con tina, doble lavabo y espejo iluminado"><figcaption>Render · Baño con tina, doble lavabo y espejo iluminado</figcaption></figure>
       </div>
     </div>

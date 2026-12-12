@@ -702,18 +702,21 @@ function abrirWhatsApp(texto) {
     }, { passive: true });
   });
 
-  /* ---------- Recorrido virtual: el video solo se descarga al pulsar play ---------- */
-  const recV = $('#recorridoVideo'), recB = $('#recPlay'), recF = $('#recVideo');
-  if (recV && recB && recF) {
-    recB.addEventListener('click', () => {
-      recF.classList.add('on');
-      recV.preload = 'auto';
-      const p = recV.play();
+  /* ---------- Recorridos virtuales: el video solo se descarga al pulsar play; solo uno suena a la vez ---------- */
+  const recVids = $$('.rec-video').map(f => ({ f, v: $('video', f), b: $('.rec-play', f) })).filter(o => o.v && o.b);
+  recVids.forEach(o => {
+    o.b.addEventListener('click', () => {
+      o.f.classList.add('on');
+      o.v.preload = 'auto';
+      const p = o.v.play();
       if (p && p.catch) p.catch(() => { /* el usuario puede usar los controles nativos */ });
-      recV.focus({ preventScroll: true });
+      o.v.focus({ preventScroll: true });
     });
-    recV.addEventListener('play', () => recF.classList.add('on'));
-  }
+    o.v.addEventListener('play', () => {
+      o.f.classList.add('on');
+      recVids.forEach(x => { if (x !== o && !x.v.paused) x.v.pause(); });
+    });
+  });
 
   /* ---------- Subir ---------- */
   const subir = $('#subir');
